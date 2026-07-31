@@ -1,0 +1,13 @@
+{
+  "name": "cr-valencia-case-study",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Public engineering case study for the CR Valencia radiology platform.",
+  "type": "module",
+  "scripts": {
+    "test": "node scripts/check-case-study.mjs"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}
